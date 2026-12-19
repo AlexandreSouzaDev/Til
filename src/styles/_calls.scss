@@ -1,0 +1,107 @@
+.calls {
+  padding: var(--space) 0 calc(var(--space) + var(--round));
+  background: $sand;
+  .soft { color: #857a73; }
+}
+
+.stage {
+  margin-top: clamp(40px, 5vw, 72px);
+  padding: clamp(16px, 3.4vw, 48px);
+  border-radius: clamp(24px, 2.8vw, 36px);
+  background: $sky url("../assets/img/ceu.webp") center 70% / cover;
+}
+
+.stage-tabs {
+  display: grid;
+  gap: 6px;
+
+  button {
+    position: relative;
+    overflow: hidden;
+    padding: 20px 22px;
+    border: 1px solid transparent;
+    border-radius: 18px;
+    background: none;
+    color: #fff;
+    text-align: left;
+    transition: background-color .35s, border-color .35s;
+    &:hover { background: rgba(#fff, .07); }
+    &[aria-selected="true"] { border-color: rgba(#fff, .2); background: rgba(#1d3347, .46); }
+  }
+}
+
+.stage-tab-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: clamp(1.1rem, 1.6vw, 1.32rem);
+  font-weight: 500;
+  letter-spacing: -.02em;
+  .bi {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    font-size: 1.05rem;
+    transition: background-color .35s;
+  }
+  [aria-selected="true"] & .bi { background: $orange; color: $ink; }
+}
+
+.stage-tab-text {
+  display: grid;
+  grid-template-rows: 0fr;
+  padding-left: 46px;
+  color: rgba(#fff, .92);
+  transition: grid-template-rows .5s cubic-bezier(.2, .8, .2, 1);
+  > span { overflow: hidden; line-height: 1.45; }
+  > span::before { content: ""; display: block; height: 8px; }
+  [aria-selected="true"] & { grid-template-rows: 1fr; }
+}
+
+.stage-progress {
+  position: absolute;
+  inset: auto 0 0;
+  height: 3px;
+  background: $orange;
+  transform-origin: left;
+  animation: fill linear both;
+}
+
+.features { margin-top: 0; padding-top: clamp(8px, 1vw, 12px); }
+
+.feature-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  height: 100%;
+  min-height: 92px;
+  padding: 18px 22px;
+  border-radius: 18px;
+  background: $blush;
+
+  .bi {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: $orange;
+    color: $ink;
+    font-size: 1.25rem;
+  }
+  h3 { font-size: 1.16rem; letter-spacing: -.02em; }
+  p { margin-top: 4px; color: #5d514b; font-size: .98rem; line-height: 1.4; }
+
+  &.is-link {
+    background: $ink;
+    color: #fff;
+    .bi { transition: transform .35s; }
+    &:hover .bi { transform: translateY(5px); }
+  }
+}
+
+@keyframes fill { from { transform: scaleX(0); } }

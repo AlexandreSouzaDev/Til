@@ -1,0 +1,49 @@
+$ink: #1b1512;
+$bark: #2c211d;
+$sheet: #fdf5f1;
+$sand: #e7ddd5;
+$blush: #f3e7e1;
+$sky: #4f7596;
+$orange: #ff8c29;
+
+$primary: $orange;
+$dark: $ink;
+$light: $sheet;
+$body-bg: $ink;
+$body-color: $ink;
+$font-family-sans-serif: "Host Grotesk Variable", "Helvetica Neue", Arial, sans-serif;
+$font-size-base: 1.0625rem;
+$line-height-base: 1.5;
+$headings-font-weight: 500;
+$headings-line-height: 1.06;
+$headings-margin-bottom: 0;
+$link-decoration: none;
+$min-contrast-ratio: 3;
+
+$container-padding-x: 2.5rem;
+$container-max-widths: (sm: 560px, md: 740px, lg: 968px, xl: 1156px, xxl: 1300px);
+
+$accordion-bg: $bark;
+$accordion-color: rgba(#fff, .78);
+$accordion-border-width: 0;
+$accordion-button-color: #fff;
+$accordion-button-active-bg: $bark;
+$accordion-button-active-color: #fff;
+$accordion-button-focus-box-shadow: none;
+$accordion-button-padding-y: 1.35rem;
+$accordion-padding-x: 1.5rem;
+$accordion-inner-border-radius: 14px;
+
+$offcanvas-bg-color: $ink;
+$offcanvas-color: #fff;
+$modal-content-bg: $sheet;
+$modal-content-border-width: 0;
+$modal-content-border-radius: 28px;
+$modal-header-border-width: 0;
+$dropdown-bg: $sheet;
+$dropdown-border-width: 0;
+$dropdown-border-radius: 16px;
+$dropdown-link-hover-bg: $blush;
+$dropdown-link-active-bg: $orange;
+$dropdown-link-active-color: $ink;
+$input-focus-border-color: $orange;

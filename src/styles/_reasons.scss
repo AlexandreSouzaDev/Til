@@ -1,0 +1,73 @@
+.reasons {
+  padding: var(--space) 0 calc(var(--space) * .7 + var(--round));
+  background: $ink;
+  color: #fff;
+  h2 { max-width: 12.5em; }
+}
+
+.portrait {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  height: clamp(640px, 66vw, 900px);
+  margin-top: clamp(40px, 5vw, 72px);
+  border-radius: clamp(24px, 2.8vw, 36px);
+  background: $sky url("../assets/img/ceu.webp") center / cover;
+
+  p {
+    position: absolute;
+    z-index: 1;
+    top: clamp(26px, 3.4vw, 48px);
+    left: clamp(22px, 3.4vw, 48px);
+    max-width: min(19em, calc(100% - 44px));
+    font-size: clamp(1.25rem, 2.1vw, 1.8rem);
+    font-weight: 500;
+    line-height: 1.22;
+    letter-spacing: -.03em;
+  }
+  img {
+    align-self: flex-end;
+    flex: none;
+    width: clamp(600px, 68%, 880px);
+    max-width: none;
+    height: auto;
+    margin-bottom: clamp(-104px, -8.1%, -72px);
+  }
+}
+
+.reasons-note {
+  margin: clamp(40px, 5vw, 68px) auto 22px;
+  font-size: 1.15rem;
+}
+
+.snippets {
+  margin-bottom: 12px;
+  ul { align-items: stretch; }
+}
+
+.snippet {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 34px;
+  width: clamp(280px, 27vw, 380px);
+  height: 100%;
+  margin: 0 12px 0 0;
+  padding: 24px;
+  border-radius: 20px;
+  background: $bark;
+  blockquote {
+    margin: 0;
+    font-size: 1.22rem;
+    font-weight: 500;
+    line-height: 1.3;
+    letter-spacing: -.02em;
+  }
+  figcaption { display: flex; gap: 10px; color: #cdbfb7; font-size: .96rem; }
+  .bi { color: $orange; }
+}
+
+@include media-breakpoint-down(md) {
+  .portrait { height: 620px; img { width: clamp(500px, 138vw, 600px); } }
+}

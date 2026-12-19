@@ -1,0 +1,27 @@
+.faq {
+  padding: var(--space) 0;
+  background: $ink;
+  color: #fff;
+  h2 { font-size: clamp(2.4rem, 4vw, 3.4rem); letter-spacing: -.045em; }
+}
+
+.accordion-item { margin-bottom: 8px; border-radius: 16px !important; }
+
+.accordion-button {
+  border-radius: 16px !important;
+  font-size: 1.14rem;
+  font-weight: 500;
+  letter-spacing: -.01em;
+  &:hover { background: #3a2c27; }
+  &::after {
+    content: "\F282";
+    width: auto;
+    height: auto;
+    background: none !important;
+    font-family: "bootstrap-icons";
+    font-size: 1rem;
+    line-height: 1;
+  }
+}
+
+.accordion-body { max-width: 44em; padding-top: 0; padding-bottom: 1.6rem; }
