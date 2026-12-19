@@ -2,7 +2,7 @@
 
 Landing page de um aplicativo fictício que legenda ligações e conversas em tempo real.
 
-**Página no ar:** [alexandresouzadev.github.io/Till](https://alexandresouzadev.github.io/Till/)
+**Página no ar:** [alexandresouzadev.github.io/Til](https://alexandresouzadev.github.io/Til/)
 
 ![React](https://img.shields.io/badge/React-19-1b1512?logo=react&logoColor=ff8c29)
 ![Vite](https://img.shields.io/badge/Vite-8-1b1512?logo=vite&logoColor=ff8c29)
@@ -74,8 +74,8 @@ A mesma ideia aparece na página. Na seção "Eles falam / Você lê", as frases
 Requisitos: Node.js 22 ou superior e npm.
 
 ```bash
-git clone https://github.com/AlexandreSouzaDev/Till.git
-cd Till
+git clone https://github.com/AlexandreSouzaDev/Til.git
+cd Til
 npm install
 npm run dev
 ```
@@ -91,7 +91,7 @@ A página abre em `http://localhost:5173`.
 ## Estrutura de pastas
 
 ```text
-Till/
+Til/
 ├── .github/workflows/
 │   └── deploy.yml            publicação no GitHub Pages
 ├── docs/                     imagens deste README
