@@ -1,6 +1,7 @@
 import { useRef } from 'react'
 import Button from '../components/Button'
 import Marquee from '../components/Marquee'
+import Photo from '../components/Photo'
 import { Mark } from '../components/Logo'
 import useCaptions from '../hooks/useCaptions'
 import { ANIMATE, gsap, SplitText, useGSAP } from '../lib/gsap'
@@ -69,7 +70,7 @@ export default function Hero() {
         </div>
 
         <div className="hero-figure">
-          <img className="hero-person" src={person} width="1500" height="1385" fetchPriority="high" alt="Mulher ruiva de camisa azul dá risada olhando para o lado" />
+          <Photo className="hero-person" src={person} width="1500" height="1385" fetchPriority="high" alt="Mulher ruiva de camisa azul dá risada olhando para o lado" />
           <p className="hero-bubble">
             <span className="hero-bubble-icon"><Mark /></span>
             <span aria-hidden="true">{current.shown || '…'}</span>

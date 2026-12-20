@@ -104,6 +104,7 @@ Til/
 │   │   ├── Logo.jsx          símbolo e marca
 │   │   ├── Marquee.jsx       faixa contínua
 │   │   ├── Navbar.jsx        menu, dropdown e offcanvas
+│   │   ├── Photo.jsx         imagem com versão para celular e nova tentativa
 │   │   ├── Phone.jsx         celular e suas cinco telas
 │   │   └── Waveform.jsx      ondas em canvas
 │   ├── data/
@@ -253,7 +254,7 @@ Estudo visual inspirado na landing page da [Rylo](https://rylo.com). O layout, o
 | `pessoa-hero.webp` | [Brooke Cagle, StockSnap](https://stocksnap.io/photo/people-woman-MU7G67710S) | CC0 |
 | `pessoa-ceu.webp` | [StockSnap](https://stocksnap.io/photo/male-fitness-KERPZTONGA) | CC0 |
 | `leitura.webp` e `leitura-celular.webp` | [LinkedIn Sales Navigator, StockSnap](https://stocksnap.io/photo/woman-working-KFOCL5M9AN) | CC0 |
-| `amigos.webp` | [Helena Lopes, StockSnap](https://stocksnap.io/photo/friends-hugging-6ZYX4YY4IR) | CC0 |
+| `amigos.webp` e `amigos-celular.webp` | [Helena Lopes, StockSnap](https://stocksnap.io/photo/friends-hugging-6ZYX4YY4IR) | CC0 |
 | `artigo-ligacao.webp` | [LinkedIn Sales Navigator, StockSnap](https://stocksnap.io/photo/handsfree-man-HGLRYTKVWL) | CC0 |
 | `artigo-libras.webp` | [PxHere](https://pxhere.com/en/photo/676098) | CC0 |
 | `artigo-reuniao.webp` | [WordPress Photos](https://wordpress.org/photos/photo/39364651ac/) | CC0 |

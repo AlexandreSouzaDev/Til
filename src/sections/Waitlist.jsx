@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import Button from '../components/Button'
+import Photo from '../components/Photo'
 import { ANIMATE, gsap, useGSAP } from '../lib/gsap'
 import scene from '../assets/img/leitura.webp'
 import sceneMobile from '../assets/img/leitura-celular.webp'
@@ -27,10 +28,9 @@ export default function Waitlist() {
 
   return (
     <section className="sheet wait" id="lista" ref={root}>
-      <picture className="wait-scene">
-        <source media="(min-width: 768px)" srcSet={scene} />
-        <img src={sceneMobile} loading="lazy" alt="Mulher de óculos e blusa branca, de olhos baixos, lê e faz anotações em um jardim" />
-      </picture>
+      <div className="wait-scene">
+        <Photo src={scene} mobileSrc={sceneMobile} loading="lazy" alt="Mulher de óculos e blusa branca, de olhos baixos, lê e faz anotações em um jardim" />
+      </div>
       <div className="container">
         <ul className="facts">
           <li><i className="bi bi-tag" aria-hidden="true" /> Grátis</li>

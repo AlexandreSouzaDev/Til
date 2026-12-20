@@ -3,7 +3,7 @@
   overflow: hidden;
   min-height: clamp(1020px, 92vw, 1380px);
   padding: var(--space) 0 calc(var(--space) + var(--round));
-  background: #37496e;
+  background: linear-gradient(#37496e 30%, #7486b4 52%, #d08f68 76%, #4a2c1b);
   color: #fff;
   .container { position: relative; display: flex; flex-direction: column; }
   .section-head { max-width: 62rem; }
@@ -67,5 +67,10 @@
 
 @include media-breakpoint-down(md) {
   .live { min-height: 1060px; }
+  .live-scene {
+    width: max(100%, 580px);
+    margin-left: calc(max(100%, 580px) / -2);
+    mask-image: linear-gradient(transparent, #000 30%);
+  }
   .live-panel { width: 100%; }
 }

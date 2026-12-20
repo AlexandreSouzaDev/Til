@@ -1,5 +1,6 @@
 import { useRef } from 'react'
 import Marquee from '../components/Marquee'
+import Photo from '../components/Photo'
 import { ANIMATE, gsap, useGSAP } from '../lib/gsap'
 import { snippets } from '../data/content'
 import person from '../assets/img/pessoa-ceu.webp'
@@ -31,7 +32,7 @@ export default function Reasons() {
         <h2 className="title-xl">Feito para quem cansou de só balançar a cabeça</h2>
         <div className="portrait">
           <p>“Aham, sim, claro” não é conversa. Quando a legenda aparece, dá para discordar, perguntar e contar a piada de volta.</p>
-          <img src={person} width="1400" height="1242" loading="lazy" alt="Senhor de barba branca e jaqueta azul sorri ao ar livre" />
+          <Photo src={person} width="1400" height="1242" loading="lazy" alt="Senhor de barba branca e jaqueta azul sorri ao ar livre" />
         </div>
       </div>
       <p className="container reasons-note">Frases que poderiam ter passado batido</p>

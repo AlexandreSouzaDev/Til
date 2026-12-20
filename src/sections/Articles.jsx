@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Photo from '../components/Photo'
 import { articles } from '../data/content'
 
 export default function Articles() {
@@ -14,7 +15,7 @@ export default function Articles() {
             <div className="col-md-6 col-lg-4" key={article.id}>
               <article className="article">
                 <div className="article-cover">
-                  <img src={article.image} loading="lazy" width="800" height="600" alt={article.alt} />
+                  <Photo src={article.image} loading="lazy" width="800" height="600" alt={article.alt} />
                   <span>{article.tag}</span>
                 </div>
                 <div className="article-body">

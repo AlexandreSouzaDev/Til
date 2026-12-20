@@ -1,19 +1,29 @@
 import { useRef } from 'react'
 import Button from '../components/Button'
+import Photo from '../components/Photo'
 import useCaptions from '../hooks/useCaptions'
 import useInView from '../hooks/useInView'
 import useSpeech from '../hooks/useSpeech'
+import { useMotion } from '../lib/motion'
 import { ANIMATE, gsap, useGSAP } from '../lib/gsap'
 import { groupTalk } from '../data/content'
 import scene from '../assets/img/amigos.webp'
+import sceneMobile from '../assets/img/amigos-celular.webp'
 
 export default function LiveTranscribe() {
   const root = useRef(null)
   const panel = useRef(null)
   const inView = useInView(panel)
+  const motion = useMotion()
   const { listening, lines, interim, error, start, stop } = useSpeech()
   const demo = useCaptions(groupTalk, { active: inView && !listening, speed: 240, hold: 18 })
   const heard = listening || lines.length > 0
+
+  const toggle = () => {
+    if (listening) return stop()
+    start()
+    panel.current.scrollIntoView({ block: 'center', behavior: motion ? 'smooth' : 'auto' })
+  }
 
   useGSAP(() => {
     gsap.matchMedia().add(ANIMATE, () => {
@@ -26,7 +36,7 @@ export default function LiveTranscribe() {
 
   return (
     <section className="sheet live" id="ao-vivo" ref={root}>
-      <img className="live-scene" src={scene} width="2000" height="1900" loading="lazy" alt="Quatro amigos abraçados, de costas, olhando o pôr do sol em um campo" />
+      <Photo className="live-scene" src={scene} mobileSrc={sceneMobile} loading="lazy" alt="Quatro amigos abraçados, de costas, olhando o pôr do sol em um campo" />
       <div className="container">
         <div className="section-head">
           <h2 className="title-icon">
@@ -34,7 +44,7 @@ export default function LiveTranscribe() {
             Transcrição ao vivo
           </h2>
           <p>Ponha o celular na mesa e leia a conversa em volta, com uma cor para cada pessoa. Esta demonstração usa o reconhecimento de voz do seu navegador.</p>
-          <Button as="button" type="button" onClick={listening ? stop : start}>
+          <Button as="button" type="button" onClick={toggle}>
             {listening ? 'Parar de ouvir' : 'Testar com a minha voz'}
           </Button>
         </div>

@@ -11,6 +11,7 @@ const MESSAGES = {
 
 export default function useSpeech(lang = 'pt-BR') {
   const recognition = useRef(null)
+  const pending = useRef('')
   const [listening, setListening] = useState(false)
   const [lines, setLines] = useState([])
   const [interim, setInterim] = useState('')
@@ -40,6 +41,7 @@ export default function useSpeech(lang = 'pt-BR') {
         if (results[i].isFinal) setLines((prev) => [...prev, text].slice(-5))
         else partial += text
       }
+      pending.current = partial
       setInterim(partial)
     }
     instance.onerror = ({ error: code }) => {
@@ -47,6 +49,9 @@ export default function useSpeech(lang = 'pt-BR') {
       setError(MESSAGES[code] ?? MESSAGES['not-allowed'])
     }
     instance.onend = () => {
+      const rest = pending.current
+      pending.current = ''
+      if (rest) setLines((prev) => [...prev, rest].slice(-5))
       setListening(false)
       setInterim('')
     }
