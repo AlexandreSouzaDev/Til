@@ -241,12 +241,6 @@ O `base: './'` do Vite deixa os caminhos relativos, então o build também funci
 | Tempo de troca das abas | `DELAY` em `src/sections/Calls.jsx` |
 | Destino do formulário | função `submit` em `src/sections/Waitlist.jsx` |
 
-## Créditos e licenças
-
-### Referência de design
-
-Estudo visual inspirado na landing page da [Rylo](https://rylo.com). O layout, o código, os textos, a marca e as imagens foram refeitos. Nenhum material da empresa foi usado e não há vínculo com ela.
-
 ### Fotografias
 
 | Arquivo | Origem | Licença |
